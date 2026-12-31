@@ -268,3 +268,33 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.quantity-controls button {
+    background: var(--accent);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.product-card img {
+    background: white;
+    object-fit: contain;
+    padding: 10px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#products {
+    scroll-margin-top: 90px;
+}
